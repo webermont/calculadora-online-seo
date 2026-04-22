@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Data Prevista do Parto Online - Calcule a DPP Grátis | Calculadora Fácil</title>
+    <meta name="description" content="Descubra a data provável do parto (DPP) de forma rápida. Calcule a data prevista do nascimento do bebê com base na última menstruação.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Data Prevista do Parto</h1>
+        
+        <p class="seo-description">
+            Parabéns pela nova fase! Nossa calculadora de DPP ajuda você a estimar a data provável do nascimento do seu bebê, utilizando a Regra de Naegele, o método mais comum para cálculos obstétricos iniciais.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="lmp">Data da Última Menstruação (DUM):</label>
+                <input type="date" id="lmp">
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateDPP()">Calcular Data do Parto</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="dpp-value">-</div>
+                <div class="result-text" id="dpp-text">Selecione a data e clique em calcular</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Como é calculada a Data Provável do Parto (DPP)?</h2>
+            <p>A maioria dos médicos utiliza a <strong>Regra de Naegele</strong> para estimar a data do parto. Este método baseia-se no fato de que a gestação humana dura, em média, 280 dias (ou 40 semanas) a partir do primeiro dia da última menstruação (DUM).</p>
+            
+            <p><strong>A lógica da Regra de Naegele é simples:</strong> <br>
+            Soma-se 7 dias à data da última menstruação, subtrai-se 3 meses e soma-se 1 ano.</p>
+            
+            <p>Por exemplo: Se a DUM foi 10 de Janeiro de 2024:<br>
+            1. Adiciona 7 dias: 17 de Janeiro.<br>
+            2. Subtrai 3 meses: 17 de Outubro.<br>
+            3. Soma 1 ano: 17 de Outubro de 2024.</p>
+
+            <h3>Entendendo as Semanas de Gestação</h3>
+            <p>É comum que as gestantes acompanhem a gravidez por semanas e não por meses. Isso acontece porque os meses têm durações diferentes (28, 30 ou 31 dias), enquanto a semana é constante.</p>
+            <ul>
+                <li><strong>1º Trimestre:</strong> Semanas 1 a 12. Fase de formação dos órgãos.</li>
+                <li><strong>2º Trimestre:</strong> Semanas 13 a 26. Fase de crescimento e movimentos fetais.</li>
+                <li><strong>3º Trimestre:</strong> Semanas 27 até o parto. Fase de amadurecimento final.</li>
+            </ul>
+
+            <h3>A DPP é uma data exata?</h3>
+            <p>É fundamental entender que a DPP é apenas uma <strong>estimativa</strong>. Muito poucos bebês nascem exatamente no dia previsto. Considera-se um parto "a termo" (no tempo certo) qualquer nascimento que ocorra entre a 37ª e a 42ª semana de gestação.</p>
+            
+            <p>Fatores que podem alterar a data real do parto incluem:</p>
+            <ul>
+                <li>Ciclos menstruais irregulares (que tornam a DUM imprecisa).</li>
+                <li>Ovulação tardia.</li>
+                <li>Condições de saúde da mãe ou do feto.</li>
+                <li>Intervenções médicas (indução de parto ou cesárea agendada).</li>
+            </ul>
+
+            <h3>Dicas para a Gestante</h3>
+            <p>Além de acompanhar a data prevista, é essencial:</p>
+            <ol>
+                <li>Realizar o <strong>Pré-Natal</strong> regularmente com um obstetra.</li>
+                <li>Fazer a ultrassonografia do primeiro trimestre, que é a forma mais precisa de ajustar a idade gestacional.</li>
+                <li>Manter uma alimentação equilibrada e hidratação constante.</li>
+                <li>Observar os sinais do corpo e procurar ajuda médica em caso de contrações regulares ou perda de líquido.</li>
+            </ol>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">O que fazer se eu não lembro a data da minha última menstruação?</div>
+                <div class="faq-answer">Nesse caso, o médico utilizará a ultrassonografia (especialmente a medida do comprimento cabeça-nádegas no início da gravidez) para estimar a idade gestacional e definir a DPP.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">O bebê pode nascer antes da data prevista?</div>
+                <div class="faq-answer">Sim. Partos prematuros ocorrem antes da 37ª semana. Já partos pós-termo ocorrem após a 42ª semana. Ambos exigem acompanhamento médico rigoroso.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">A Regra de Naegele funciona para todas as mulheres?</div>
+                <div class="faq-answer">Ela funciona melhor para mulheres com ciclos regulares de 28 dias. Para quem tem ciclos mais longos ou curtos, a data real pode variar alguns dias.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Cuide da sua saúde e do bebê:</h3>
+            <p>Explore nossas outras ferramentas de saúde para manter tudo em dia:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../calculadora-de-agua/">Calculadora de Água Diária</a></li>
+                <li><a href="../imc/">Calculadora de IMC Online</a></li>
+                <li><a href="../calorias-diarias/">Calculadora de Calorias</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateDPP() {
+            const lmpInput = document.getElementById('lmp').value;
+            const valueSpan = document.getElementById('dpp-value');
+            const textSpan = document.getElementById('dpp-text');
+
+            if (!lmpInput) {
+                alert('Por favor, selecione a data da última menstruação.');
+                return;
+            }
+
+            const lmp = new Date(lmpInput);
+            const dpp = new Date(lmp);
+
+            // Naegele's Rule: LMP + 7 days - 3 months + 1 year
+            dpp.setDate(dpp.getDate() + 7);
+            dpp.setMonth(dpp.getMonth() - 3);
+            dpp.setFullYear(dpp.getFullYear() + 1);
+
+            const options = { day: 'numeric', month: 'long', year: 'numeric' };
+            valueSpan.innerText = dpp.toLocaleDateString('pt-BR', options);
+            textSpan.innerText = `A data provável do parto é ${dpp.toLocaleDateString('pt-BR', options)}.`;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Idade Online Grátis - Descubra sua Idade Exata | Calculadora Fácil</title>
+    <meta name="description" content="Descubra sua idade exata em anos, meses, dias e até segundos! Calcule a diferença entre datas de forma simples e rápida com nossa calculadora gratuita.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Idade Online Grátis</h1>
+        
+        <p class="seo-description">
+            Quer saber exatamente quantos dias você já viveu ou quanto tempo falta para o seu próximo aniversário? Nossa calculadora de idade fornece a contagem exata de tempo entre a data de nascimento e hoje.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="birthdate">Data de Nascimento:</label>
+                <input type="date" id="birthdate">
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateAge()">Calcular Minha Idade</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="age-value">-</div>
+                <div class="result-text" id="age-text">Selecione a data e clique em calcular</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Como funciona a Calculadora de Idade?</h2>
+            <p>Calcular a idade parece simples, mas quando queremos a <strong>idade exata</strong>, precisamos levar em conta fatores como anos bissextos e a quantidade variável de dias em cada mês.</p>
+            
+            <p>Nossa ferramenta utiliza o objeto de data do JavaScript para subtrair a data de nascimento da data atual, convertendo a diferença de milissegundos para as unidades que mais nos interessam: anos, meses e dias.</p>
+
+            <h3>Por que calcular a idade exata?</h3>
+            <p>Existem diversas situações onde a idade precisa é necessária:</p>
+            <ul>
+                <li><strong>Documentação Legal:</strong> Verificação de maioridade para contratos ou concursos.</li>
+                <li><strong>Curiosidade Pessoal:</strong> Saber quantos dias, horas ou segundos você já existiu no mundo.</li>
+                <li><strong>Planejamento de Datas:</strong> Calcular a diferença de idade entre duas pessoas ou a data de um aniversário especial (como 10.000 dias de vida).</li>
+                <li><strong>Desenvolvimento Infantil:</strong> Pais e pediatras utilizam a idade exata em meses para acompanhar o crescimento de bebês.</li>
+            </ul>
+
+            <h3>O que são Anos Bissextos?</h3>
+            <p>Para que o calendário humano se mantenha alinhado com a órbita da Terra ao redor do Sol, adicionamos um dia extra ao mês de fevereiro a cada quatro anos. Esse é o chamado <strong>Ano Bissexto</strong>.</p>
+            <p>Sem esse ajuste, as estações do ano começariam a se deslocar no calendário ao longo dos séculos. Nossa calculadora leva esses dias extras em conta para garantir que sua idade em dias seja 100% precisa.</p>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Como saber quantos dias faltam para o meu aniversário?</div>
+                <div class="faq-answer">Basta inserir sua data de nascimento em nossa calculadora. O resultado mostrará a idade atual, e você poderá subtrair a data de hoje da data do seu próximo aniversário para saber os dias restantes.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">A calculadora funciona para datas passadas?</div>
+                <div class="faq-answer">Sim! Você pode usar a ferramenta para descobrir a idade de qualquer pessoa ou evento histórico, bastando inserir a data correta.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Qual a diferença entre idade cronológica e idade biológica?</div>
+                <div class="faq-answer">A idade cronológica é o tempo decorrido desde o nascimento (o que calculamos aqui). A idade biológica refere-se ao estado de saúde e desgaste do corpo, que pode ser maior ou menor que a cronológica dependendo do estilo de vida.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Explore outras ferramentas úteis:</h3>
+            <p>Continue explorando nossas calculadoras gratuitas para facilitar seu dia a dia:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../imc/">Calculadora de IMC (Saúde)</a></li>
+                <li><a href="../calculadora-de-agua/">Calculadora de Água Diária (Saúde)</a></li>
+                <li><a href="../porcentagem/">Calculadora de Porcentagem (Matemática)</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateAge() {
+            const birthDateInput = document.getElementById('birthdate').value;
+            const valueSpan = document.getElementById('age-value');
+            const textSpan = document.getElementById('age-text');
+
+            if (!birthDateInput) {
+                alert('Por favor, selecione sua data de nascimento.');
+                return;
+            }
+
+            const birthDate = new Date(birthDateInput);
+            const today = new Date();
+
+            if (birthDate > today) {
+                alert('A data de nascimento não pode ser no futuro!');
+                return;
+            }
+
+            let years = today.getFullYear() - birthDate.getFullYear();
+            let months = today.getMonth() - birthDate.getMonth();
+            let days = today.getDate() - birthDate.getDate();
+
+            if (days < 0) {
+                months--;
+                const lastMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+                days += lastMonth.getDate();
+            }
+
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+
+            // Total de dias aproximado
+            const diffTime = Math.abs(today - birthDate);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+            valueSpan.innerText = `${years} Anos`;
+            textSpan.innerText = `Você tem ${years} anos, ${months} meses e ${days} dias. Total de ${diffDays.toLocaleString('pt-BR')} dias de vida!`;
+        }
+    </script>
+</body>
+</html>

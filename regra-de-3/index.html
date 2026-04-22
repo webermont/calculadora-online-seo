@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Regra de 3 Online Grátis - Resolva Proporções Simples | Calculadora Fácil</title>
+    <meta name="description" content="Resolva qualquer problema de regra de três simples de forma instantânea. Ferramenta gratuita e didática para estudantes e profissionais.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Regra de 3</h1>
+        
+        <p class="seo-description">
+            A regra de três é uma das ferramentas matemáticas mais úteis do cotidiano. Seja para ajustar uma receita, calcular a proporção de um ingrediente ou resolver problemas de escala, nossa calculadora resolve a proporção para você em segundos.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <p style="text-align: center; margin-bottom: 20px; font-weight: bold;">Se A está para B, assim como C está para X</p>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                    <label for="valA">Valor A:</label>
+                    <input type="number" id="valA" placeholder="Ex: 100" step="any">
+                </div>
+                <div class="form-group">
+                    <label for="valB">Valor B:</label>
+                    <input type="number" id="valB" placeholder="Ex: 20" step="any">
+                </div>
+                <div class="form-group">
+                    <label for="valC">Valor C:</label>
+                    <input type="number" id="valC" placeholder="Ex: 250" step="any">
+                </div>
+                <div class="form-group">
+                    <label for="valX">Valor X (Resultado):</label>
+                    <input type="text" id="valX" placeholder="O resultado aparecerá aqui" disabled style="background:#eee;">
+                </div>
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateRuleOfThree()">Calcular Valor de X</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="rule-value">-</div>
+                <div class="result-text" id="rule-text">Insira os valores para descobrir a proporção</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>O que é a Regra de Três Simples?</h2>
+            <p>A <strong>regra de três simples</strong> é um processo matemático para encontrar um valor desconhecido quando conhecemos outros três valores que mantêm uma proporção entre si. Ela é baseada no conceito de razões e proporções.</p>
+            
+            <p>Existem dois tipos de regra de três, dependendo da relação entre as grandezas:</p>
+            
+            <h3>1. Regra de Três Direta</h3>
+            <p>Ocorre quando as grandezas são <strong>diretamente proporcionais</strong>. Ou seja, se uma aumenta, a outra também aumenta na mesma proporção. <br>
+            <em>Exemplo: Se 2 quilos de carne custam R$ 60,00, 4 quilos custarão R$ 120,00.</em></p>
+            
+            <h3>2. Regra de Três Inversa</h3>
+            <p>Ocorre quando as grandezas são <strong>inversamente proporcionais</strong>. Se uma aumenta, a outra diminui. <br>
+            <em>Exemplo: Se 2 pedreiros constroem um muro em 10 dias, 4 pedreiros (trabalhando no mesmo ritmo) construirão o mesmo muro em 5 dias.</em></p>
+            <p><strong>Nota:</strong> Nossa calculadora resolve a regra de três <strong>direta</strong>, que é a mais comum no dia a dia.</p>
+
+            <h3>Como resolver manualmente?</h3>
+            <p>Para resolver a proporção A/B = C/X, siga estes passos:</p>
+            <ol>
+                <li><strong>Monte a proporção:</strong> Coloque as grandezas iguais na mesma coluna.</li>
+                <li><strong>Multiplique cruzado:</strong> Multiplique o valor B pelo valor C.</li>
+                <li><strong>Divida pelo restante:</strong> Divida o resultado da multiplicação pelo valor A.</li>
+            </ol>
+            <p><strong>Fórmula:</strong> <code>X = (B * C) / A</code></p>
+
+            <h3>Exemplos Práticos do Cotidiano</h3>
+            <ul>
+                <li><strong>Culinária:</strong> Se uma receita para 4 pessoas usa 200g de farinha, quanto usarei para 6 pessoas? <br> (4/200 = 6/X $\rightarrow$ X = 300g).</li>
+                <li><strong>Câmbio de Moeda:</strong> Se 1 dólar vale 5,00 reais, quanto valem 50 dólares? <br> (1/5 = 50/X $\rightarrow$ X = 250 reais).</li>
+                <li><strong>Mapas e Escalas:</strong> Se 1cm no mapa representa 10km na vida real, quantos km representam 5,5cm? <br> (1/10 = 5,5/X $\rightarrow$ X = 55km).</li>
+            </ul>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Posso usar a regra de três para tudo?</div>
+                <div class="faq-answer">Quase tudo que envolva proporção linear. No entanto, ela não funciona para crescimentos exponenciais (como juros compostos) ou relações não lineares.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">O que é a Regra de Três Composta?</div>
+                <div class="faq-answer">É quando envolvemos mais de duas grandezas (ex: 3 pedreiros, 5 horas por dia, 10 metros de muro). Ela exige um processo de análise mais complexo para cada grandeza.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Como saber se a proporção é direta ou inversa?</div>
+                <div class="faq-answer">Faça a pergunta: "Se eu aumentar a primeira grandeza, a segunda também deve aumentar?". Se sim, é direta. Se a segunda deve diminuir, é inversa.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Outras ferramentas matemáticas:</h3>
+            <p>Domine a matemática básica com nossas outras calculadoras gratuitas:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../porcentagem/">Calculadora de Porcentagem</a></li>
+                <li><a href="../conversao-medidas/">Conversão de Medidas Online</a></li>
+                <li><a href="../juros-simples/">Calculadora de Juros Simples</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateRuleOfThree() {
+            const a = parseFloat(document.getElementById('valA').value);
+            const b = parseFloat(document.getElementById('valB').value);
+            const c = parseFloat(document.getElementById('valC').value);
+            const xInput = document.getElementById('valX');
+            const valueSpan = document.getElementById('rule-value');
+            const textSpan = document.getElementById('rule-text');
+
+            if (isNaN(a) || isNaN(b) || isNaN(c) || a === 0) {
+                alert('Por favor, insira valores válidos. O Valor A não pode ser zero.');
+                return;
+            }
+
+            const x = (b * c) / a;
+            
+            xInput.value = x.toFixed(2);
+            valueSpan.innerText = x.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
+            textSpan.innerText = `O valor de X para a proporção ${a} : ${b} :: ${c} : X é ${x.toFixed(2)}.`;
+        }
+    </script>
+</body>
+</html>

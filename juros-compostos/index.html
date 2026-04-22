@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Juros Compostos Online Grátis - Simule Investimentos | Calculadora Fácil</title>
+    <meta name="description" content="Simule seus investimentos com nossa calculadora de juros compostos. Veja quanto seu dinheiro renderá ao longo do tempo e planeje seu futuro financeiro.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Juros Compostos</h1>
+        
+        <p class="seo-description">
+            Planeje sua liberdade financeira! Utilize nossa calculadora de juros compostos para simular investimentos, poupança e entender o efeito da "bola de neve" no seu dinheiro ao longo do tempo.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="initial">Valor Inicial (R$):</label>
+                <input type="number" id="initial" placeholder="Ex: 1000" min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="monthly">Aporte Mensal (R$):</label>
+                <input type="number" id="monthly" placeholder="Ex: 100" min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="rate">Taxa de Juros Mensal (%):</label>
+                <input type="number" id="rate" placeholder="Ex: 1.0" min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="period">Período (Meses):</label>
+                <input type="number" id="period" placeholder="Ex: 12" min="1">
+            </div>
+            
+            <button class="btn-calculate" onclick="calcCompound()">Simular Investimento</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="total-value">-</div>
+                <div class="result-text" id="total-text">O valor final aparecerá aqui</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>O que são Juros Compostos?</h2>
+            <p>Os <strong>juros compostos</strong> são conhecidos como "juros sobre juros". Diferente dos juros simples, onde a taxa incide apenas sobre o valor principal, nos juros compostos a taxa incide sobre o valor principal mais os juros acumulados de períodos anteriores.</p>
+            
+            <p>Isso cria um efeito exponencial, fazendo com que o montante cresça cada vez mais rápido com o passar do tempo. É a base da maioria dos investimentos financeiros, como Tesouro Direto, CDBs e Fundos de Investimento.</p>
+
+            <h3>A Fórmula dos Juros Compostos</h3>
+            <p>A fórmula básica para calcular o montante final é: <code>M = P * (1 + i)^n</code></p>
+            <ul>
+                <li><strong>M:</strong> Montante final</li>
+                <li><strong>P:</strong> Principal (valor inicial)</li>
+                <li><strong>i:</strong> Taxa de juros (em decimal, ex: 1% = 0,01)</li>
+                <li><strong>n:</strong> Número de períodos (tempo)</li>
+            </ul>
+            <p>Nossa calculadora expande essa fórmula para incluir <strong>aportes mensais</strong>, o que reflete a realidade de quem poupa mensalmente.</p>
+
+            <h3>Exemplo Prático de Investimento</h3>
+            <p>Imagine que você invista R$ 1.000,00 iniciais, com um aporte mensal de R$ 100,00, a uma taxa de 1% ao mês, durante 12 meses:</p>
+            <ul>
+                <li><strong>Total Investido:</strong> R$ 2.200,00</li>
+                <li><strong>Total em Juros:</strong> Aproximadamente R$ 155,00</li>
+                <li><strong>Montante Final:</strong> R$ 2.355,00</li>
+            </ul>
+            <p>Note que, quanto maior o prazo (n), maior é o impacto dos juros. Se você mantivesse esse mesmo investimento por 10 anos, a diferença entre o valor investido e o montante final seria gigantesca devido ao poder do tempo.</p>
+        </section>
+        
+        <section class="content-section">
+            <h2>Dicas para Maximizar seus Ganhos</h2>
+            <p>Para fazer os juros compostos trabalharem a seu favor, foque em três pilares:</p>
+            <ol>
+                <li><strong>Tempo:</strong> Comece a investir o quanto antes. O tempo é o fator mais importante na fórmula exponencial.</li>
+                <li><strong>Aportes Constantes:</strong> Manter a disciplina de investir todos os meses acelera drasticamente o crescimento do patrimônio.</li>
+                <li><strong>Taxa de Juros:</strong> Busque investimentos com a melhor relação risco x retorno. Pequenas diferenças na taxa (ex: de 0,8% para 1,1%) geram diferenças enormes no longo prazo.</li>
+            </ol>
+        </section>
+
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Qual a diferença entre Juros Simples e Compostos?</div>
+                <div class="faq-answer">Nos juros simples, o juro é calculado apenas sobre o valor inicial. Nos compostos, o juro de cada mês é somado ao capital para o cálculo do juro do mês seguinte.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Onde encontrar a taxa de juros para simular?</div>
+                <div class="faq-answer">Você pode usar a taxa Selic como referência para renda fixa ou a rentabilidade histórica de fundos de investimento.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Investir pouco dinheiro vale a pena com juros compostos?</div>
+                <div class="faq-answer">Sim! O segredo dos juros compostos é a constância e o tempo. Mesmo valores pequenos, investidos mensalmente, tornam-se quantias significativas em alguns anos.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Mais ferramentas para você:</h3>
+            <p>Otimize sua vida com nossas outras calculadoras gratuitas:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../imc/">Calculadora de IMC (Saúde)</a></li>
+                <li><a href="../porcentagem/">Calculadora de Porcentagem (Matemática)</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calcCompound() {
+            const p = parseFloat(document.getElementById('initial').value) || 0;
+            const pm = parseFloat(document.getElementById('monthly').value) || 0;
+            const i = (parseFloat(document.getElementById('rate').value) || 0) / 100;
+            const n = parseInt(document.getElementById('period').value) || 0;
+            
+            const valueSpan = document.getElementById('total-value');
+            const textSpan = document.getElementById('total-text');
+
+            if (n <= 0) {
+                alert('Por favor, insira um período válido.');
+                return;
+            }
+
+            // Fórmula: M = P(1+i)^n + PM * [((1+i)^n - 1) / i]
+            const compoundInterest = p * Math.pow((1 + i), n);
+            const monthlyContribution = i === 0 ? (pm * n) : pm * ((Math.pow((1 + i), n) - 1) / i);
+            
+            const total = compoundInterest + monthlyContribution;
+
+            valueSpan.innerText = total.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+            textSpan.innerText = `Montante Final após ${n} meses`;
+        }
+    </script>
+</body>
+</html>

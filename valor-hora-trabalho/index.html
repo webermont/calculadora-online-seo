@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Valor Hora Trabalho Online - Quanto Cobrar Freelancer | Calculadora Fácil</title>
+    <meta name="description" content="Descubra quanto cobrar por hora de trabalho. Calcule seu valor hora com base nos seus custos fixos, lucro desejado e horas disponíveis. Ideal para freelancers.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Valor Hora Trabalho</h1>
+        
+        <p class="seo-description">
+            Você é freelancer ou autônomo e não sabe quanto cobrar? Cobrar a menos prejudica seu negócio; cobrar a mais afasta clientes. Nossa calculadora ajuda você a definir um valor hora justo e lucrativo.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="expenses">Custos Fixos Mensais (R$):</label>
+                <input type="number" id="expenses" placeholder="Ex: 1500 (Aluguel, Internet, Software)" min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="salary">Salário/Lucro Desejado (R$):</label>
+                <input type="number" id="salary" placeholder="Ex: 4000" min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="hours">Horas Trabalháveis por Mês:</label>
+                <input type="number" id="hours" placeholder="Ex: 160" min="1">
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateHourlyRate()">Calcular Valor Hora</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="rate-value">-</div>
+                <div class="result-text" id="rate-text">Seu valor hora aparecerá aqui</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-//section">
+            <h2>Como definir o preço da sua hora de trabalho?</h2>
+            <p>Muitos profissionais cometem o erro de olhar apenas para o mercado para definir seus preços. No entanto, o mercado não conhece seus custos. Para ser sustentável, seu valor hora deve cobrir todas as suas despesas e ainda proporcionar o lucro que você deseja para viver.</p>
+            
+            <p>Nossa calculadora utiliza a lógica de <strong>Custo de Operação + Margem de Lucro</strong>. A fórmula simplificada é:</p>
+            <div style="text-align: center; font-size: 1.5rem; margin: 20px 0; font-weight: bold; color: #3498db;">
+                Valor Hora = (Custos Fixos + Salário Desejado) / Horas Úteis
+            </div>
+
+            <h3>O que considerar nos Custos Fixos?</h3>
+            <p>Não esqueça de incluir tudo o que você gasta para manter seu "escritório" funcionando, mesmo que seja em casa:</p>
+            <ul>
+                <li><strong>Software e Assinaturas:</strong> Adobe, Office, Hosting, ferramentas de gestão.</li>
+                <li><strong>Internet e Energia:</strong> Uma porcentagem da conta da sua casa.</li>
+                <li><strong>Equipamento:</strong> Provisão para troca de notebook, teclado, mouse (depreciação).</li>
+                <li><strong>Marketing:</strong> Anúncios, site, portfólio.</li>
+                <li><strong>Impostos:</strong> Se você é MEI ou PJ, inclua a guia mensal do imposto.</li>
+            </ul>
+
+            <h3>A Armadilha das "Horas Trabalháveis"</h3>
+            <p>Um erro comum é dividir o custo por 220 horas mensais (44h semanais). Como freelancer, você não fatura todas as horas. Você gasta tempo com:</p>
+            <ul>
+                <li>Prospecção de novos clientes.</li>
+                <li>Reuniões e orçamentos.</li>
+                <li>Estudo e atualização profissional.</li>
+                <li>Administração e financeiro.</li>
+            </ul>
+            <p><strong>Dica:</strong> Calcule suas horas faturáveis como sendo cerca de 60% a 70% do seu tempo total. Se você trabalha 160h/mês, considere apenas 100h como faturáveis.</p>
+
+            <h3>Como ajustar o valor para o cliente?</h3>
+            <p>Após encontrar seu valor hora base, você pode ajustá-lo dependendo do projeto:</p>
+            <ul>
+                <li><strong>Complexidade Alta:</strong> Aumente a margem se o projeto exigir conhecimento raro ou urgência extrema.</li>
+                <li><strong>Volume Alto:</strong> Se o cliente fechar um contrato de 6 meses com horas garantidas, você pode oferecer um desconto estratégico.</li>
+                <li><strong>Valor Agregado:</strong> Se o seu trabalho gera um lucro imenso para o cliente, cobre pelo valor entregue, não apenas pelas horas gastas.</li>
+            </ul>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Devo cobrar o mesmo valor para todos os clientes?</div>
+                <div class="faq-answer">Não necessariamente. Você pode ter uma tabela de preços diferente para clientes recorrentes (contratos) e clientes pontuais (projetos rápidos).</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">E se o valor hora ficar muito acima do mercado?</div>
+                <div class="faq-answer">Se o valor ficar inviável, você tem três opções: reduzir seus custos fixos, diminuir sua pretensão salarial ou aumentar sua produtividade/especialização para justificar o preço premium.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Como cobrar por projeto em vez de hora?</div>
+                <div class="faq-answer">Estime quantas horas o projeto levará, multiplique pelo seu valor hora e adicione uma margem de segurança de 20% para imprevistos.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Mais ferramentas financeiras:</h3>
+            <p>Organize seu dinheiro e seus investimentos com nossas outras ferramentas:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../juros-compostos/">Simulador de Juros Compostos</a></li>
+                <li><a href="../juros-simples/">Calculadora de Juros Simples</a></li>
+                <li><a href="../porcentagem/">Calculadora de Porcentagem</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateHourlyRate() {
+            const expenses = parseFloat(document.getElementById('expenses').value) || 0;
+            const salary = parseFloat(document.getElementById('salary').value) || 0;
+            const hours = parseFloat(document.getElementById('hours').value);
+            const valueSpan = document.getElementById('rate-value');
+            const textSpan = document.getElementById('rate-text');
+
+            if (isNaN(hours) || hours <= 0) {
+                alert('Por favor, insira a quantidade de horas trabalháveis.');
+                return;
+            }
+
+            const totalNeeded = expenses + salary;
+            const hourlyRate = totalNeeded / hours;
+
+            valueSpan.innerText = hourlyRate.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+            textSpan.innerText = `Para cobrir seus custos e ter o lucro desejado, você deve cobrar no mínimo este valor por hora.`;
+        }
+    </script>
+</body>
+</html>

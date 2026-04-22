@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Água Online Grátis - Saiba Quanta Água Beber por Dia | Calculadora Fácil</title>
+    <meta name="description" content="Descubra a quantidade ideal de água para o seu corpo. Calcule sua ingestão diária de água baseada no seu peso para manter a saúde e a hidratação em dia.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Água Online Grátis</h1>
+        
+        <p class="seo-description">
+            Você sabe quanta água deve beber por dia? A hidratação correta é fundamental para o funcionamento do organismo, melhora a pele, auxilia na digestão e aumenta a energia. Calcule agora a sua necessidade diária.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="weight">Seu Peso (kg):</label>
+                <input type="number" id="weight" placeholder="Ex: 70" min="1" step="0.1">
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateWater()">Calcular Necessidade de Água</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="water-value">-</div>
+                <div class="result-text" id="water-text">Seu resultado aparecerá aqui</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Por que calcular a ingestão de água por peso?</h2>
+            <p>Muitas pessoas já ouviram a regra geral de "beber 2 litros de água por dia". No entanto, a ciência mostra que a necessidade de hidratação varia drasticamente de pessoa para pessoa. Alguém que pesa 50kg tem necessidades metabólicas diferentes de alguém que pesa 110kg.</p>
+            
+            <p>O cálculo base utilizado por nossa ferramenta segue a recomendação de <strong>35ml de água para cada quilograma de peso corporal</strong>. Esta é uma média saudável para adultos com atividade física moderada e clima temperado.</p>
+
+            <h3>Exemplos de Necessidade Diária</h3>
+            <ul>
+                <li><strong>Pessoa de 60kg:</strong> 60 x 35ml = 2.100ml (2,1 Litros)</li>
+                <li><strong>Pessoa de 80kg:</strong> 80 x 35ml = 2.800ml (2,8 Litros)</li>
+                <li><strong>Pessoa de 100kg:</strong> 100 x 35ml = 3.500ml (3,5 Litros)</li>
+            </ul>
+
+            <h3>Fatores que alteram a quantidade de água</h3>
+            <p>Embora o cálculo por peso seja um excelente ponto de partida, alguns fatores podem aumentar a sua necessidade diária de líquidos:</p>
+            <ul>
+                <li><strong>Atividade Física:</strong> Durante o exercício, você perde água através do suor. Adicione cerca de 500ml a 1 litro para cada hora de atividade intensa.</li>
+                <li><strong>Clima:</strong> Em dias de calor intenso ou baixa umidade do ar, a evaporação corporal aumenta, exigindo mais hidratação.</li>
+                <li><strong>Saúde:</strong> Febre, diarreia ou vômitos causam perda rápida de líquidos e exigem reposição imediata.</li>
+                <li><strong>Alimentação:</strong> Dietas ricas em proteínas ou sódio podem exigir um consumo maior de água para auxiliar os rins no processamento.</li>
+            </ul>
+
+            <h3>Benefícios de manter-se hidratado</h3>
+            <p>Beber a quantidade correta de água traz melhorias imediatas para a saúde:</p>
+            <ol>
+                <li><strong>Melhora a Função Cognitiva:</strong> O cérebro é composto majoritariamente por água; a desidratação causa fadiga mental e falta de concentração.</li>
+                <li><strong>Controle de Peso:</strong> A água aumenta a saciedade e acelera o metabolismo, auxiliando em dietas de emagrecimento.</li>
+                <li><strong>Pele Saudável:</strong> A hidratação adequada mantém a elasticidade da pele e reduz a aparência de linhas finas.</li>
+                <li><strong>Saúde Renal:</strong> Ajuda a eliminar toxinas do corpo e previne a formação de pedras nos rins.</li>
+            </ol>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Posso substituir a água por sucos ou chás?</div>
+                <div class="faq-answer">Embora outros líquidos contribuam para a hidratação, a água pura é a melhor opção por não conter calorias, açúcares ou cafeína (que pode ter efeito diurético).</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">O que acontece se eu beber água demais?</div>
+                <div class="faq-answer">Existe uma condição rara chamada hiponatremia, onde o excesso de água dilui demais o sódio no sangue. Por isso, beba água conforme a necessidade do seu corpo e a sede.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Como criar o hábito de beber mais água?</div>
+                <div class="faq-answer">Use garrafas com marcações de volume, utilize aplicativos de lembrete ou tente beber um copo de água logo após acordar e antes de cada refeição.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Mais ferramentas de saúde para você:</h3>
+            <p>Cuide do seu corpo de forma completa com nossas outras ferramentas gratuitas:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../imc/">Calculadora de IMC (Índice de Massa Corporal)</a></li>
+                <li><a href="../calculadora-de-idade/">Descubra sua idade exata</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateWater() {
+            const weight = parseFloat(document.getElementById('weight').value);
+            const valueSpan = document.getElementById('water-value');
+            const textSpan = document.getElementById('water-text');
+
+            if (isNaN(weight) || weight <= 0) {
+                alert('Por favor, insira um peso válido.');
+                return;
+            }
+
+            const totalMl = weight * 35;
+            const liters = (totalMl / 1000).toFixed(2);
+
+            valueSpan.innerText = `${liters} Litros`;
+            textSpan.innerText = `Sua necessidade diária estimada é de ${totalMl} ml de água.`;
+        }
+    </script>
+</body>
+</html>

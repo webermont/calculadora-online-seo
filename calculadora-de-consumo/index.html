@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Consumo de Combustível Online - Calcule km/l Grátis | Calculadora Fácil</title>
+    <meta name="description" content="Descubra quanto seu carro consome de combustível. Calcule a média de km por litro (km/l) de forma rápida e simples com nossa ferramenta gratuita.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Consumo de Combustível</h1>
+        
+        <p class="seo-description">
+            Quer saber se o seu carro está gastando demais? Nossa calculadora de consumo de combustível ajuda você a descobrir a média exata de quilômetros por litro (km/l) do seu veículo, permitindo economizar e planejar suas viagens.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="distance">Distância Percorrida (km):</label>
+                <input type="number" id="distance" placeholder="Ex: 450" min="0" step="0.1">
+            </div>
+            
+            <div class="form-group">
+                <label for="fuel">Combustível Abastecido (Litros):</label>
+                <input type="number" id="fuel" placeholder="Ex: 35.5" min="0" step="0.01">
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateFuel()">Calcular Consumo Médio</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="fuel-value">-</div>
+                <div class="result-text" id="fuel-text">Seu resultado aparecerá aqui</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Como funciona o cálculo de consumo (km/l)?</h2>
+            <p>Calcular o consumo de combustível do seu veículo é fundamental para controlar gastos e identificar problemas mecânicos que possam estar aumentando o gasto de gasolina, etanol ou diesel.</p>
+            
+            <p>A fórmula é extremamente simples: basta dividir a distância percorrida pela quantidade de litros consumidos para completar o tanque.</p>
+            <p><strong>Fórmula:</strong> <code>Consumo = Distância (km) / Combustível (L)</code></p>
+
+            <h3>Passo a passo para um cálculo preciso:</h3>
+            <p>Para obter a média real do seu carro, não confie apenas no computador de bordo. Siga estes passos:</p>
+            <ol>
+                <li><strong>Abasteça o tanque</strong> completamente até o travamento automático da bomba.</li>
+                <li><strong>Zere o odômetro</strong> parcial (Trip) do seu veículo.</li>
+                <li><strong>Rode normalmente</strong> com o carro por alguns dias ou faça uma viagem.</li>
+                <li><strong>Abasteça novamente</strong> até o tanque ficar cheio e anote quantos litros entraram no posto.</li>
+                <li><strong>Anote a quilometragem</strong> percorrida desde o último abastecimento.</li>
+                <li><strong>Insira esses dados</strong> em nossa calculadora!</li>
+            </ol>
+
+            <h3>Exemplo Prático</h3>
+            <p>Se você viajou 500 km e, ao voltar para casa, precisou de 40 litros para encher o tanque novamente:</p>
+            <p>Cálculo: 500 / 40 = <strong>12,5 km/l</strong></p>
+
+            <h3>Dicas para economizar combustível</h3>
+            <ul>
+                <li><strong>Calibragem dos Pneus:</strong> Pneus murchos aumentam o atrito com o solo, forçando o motor e elevando o consumo.</li>
+                <li><strong>Manutenção em Dia:</strong> Filtros de ar e velas gastas prejudicam a queima do combustível.</li>
+                <li><strong>Modo de Condução:</strong> Evite acelerações bruscas e frenagens constantes. Manter uma velocidade constante é a melhor forma de economizar.</li>
+                <li><strong>Peso Desnecessário:</strong> Retire objetos pesados do porta-malas que não sejam úteis.</li>
+            </ul>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Qual a diferença entre consumo urbano e rodoviário?</div>
+                <div class="faq-answer">O consumo urbano é geralmente maior (km/l menor) devido ao "anda e para" do trânsito, semáforos e marchas baixas. Na estrada, o carro mantém a velocidade e marchas altas, tornando-se mais eficiente.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">O computador de bordo é confiável?</div>
+                <div class="faq-answer">Ele fornece uma estimativa em tempo real, mas pode variar alguns porcentos em relação ao cálculo manual (método do tanque cheio), que é o mais preciso.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Combustível adulterado afeta o consumo?</div>
+                <div class="faq-answer">Sim. Combustíveis de má qualidade ou adulterados reduzem a eficiência da queima, fazendo com que o carro consuma mais para entregar a mesma potência.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Outras ferramentas úteis:</h3>
+            <p>Continue economizando e organizando sua vida com nossas outras calculadoras:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../porcentagem/">Calculadora de Porcentagem (Descontos)</a></li>
+                <li><a href="../juros-compostos/">Simulador de Juros Compostos (Investimentos)</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateFuel() {
+            const distance = parseFloat(document.getElementById('distance').value);
+            const fuel = parseFloat(document.getElementById('fuel').value);
+            const valueSpan = document.getElementById('fuel-value');
+            const textSpan = document.getElementById('fuel-text');
+
+            if (isNaN(distance) || isNaN(fuel) || distance <= 0 || fuel <= 0) {
+                alert('Por favor, insira valores válidos para distância e combustível.');
+                return;
+            }
+
+            const consumption = distance / fuel;
+
+            valueSpan.innerText = consumption.toFixed(2) + ' km/l';
+            textSpan.innerText = `Seu veículo faz em média ${consumption.toFixed(2)} quilômetros por litro.`;
+        }
+    </script>
+</body>
+</html>

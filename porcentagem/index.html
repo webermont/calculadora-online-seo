@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Porcentagem Online Grátis - Calcule Descontos e Acréscimos | Calculadora Fácil</title>
+    <meta name="description" content="Calcule porcentagens de forma rápida e simples. Descubra valores de descontos, acréscimos e a porcentagem entre dois números com nossa ferramenta gratuita.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Porcentagem Online Grátis</h1>
+        
+        <p class="seo-description">
+            Precisa calcular um desconto, um aumento ou descobrir quanto um valor representa de um total? Nossa calculadora de porcentagem é a ferramenta ideal para resolver esses cálculos em segundos, sem erros.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="value">Valor Principal (R$ ou Unidades):</label>
+                <input type="number" id="value" placeholder="Ex: 100" min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="percent">Porcentagem (%):</label>
+                <input type="number" id="percent" placeholder="Ex: 15" min="0" step="0.1">
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px;">
+                <button class="btn-calculate" onclick="calcPercent('value')">Achar Valor</button>
+                <button class="btn-calculate" onclick="calcPercent('discount')">Aplicar Desconto</button>
+                <button class="btn-calculate" onclick="calcPercent('increase')">Aplicar Acréscimo</button>
+                <button class="btn-calculate" onclick="calcPercent('share')">Achar % do Total</button>
+            </div>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="perc-value">-</div>
+                <div class="result-text" id="perc-text">Selecione uma operação acima</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Como calcular porcentagem?</h2>
+            <p>A <strong>porcentagem</strong> é uma forma de expressar uma proporção de um número em relação a 100. O símbolo "%" significa literalmente "por cento", ou seja, "dividido por cem".</p>
+            
+            <p>Existem três formas principais de usar nossa calculadora de porcentagem:</p>
+            
+            <h3>1. Descobrir o valor de uma porcentagem</h3>
+            <p>Quando você quer saber quanto é, por exemplo, 15% de R$ 200,00. <br>
+            <strong>Fórmula:</strong> (Valor x Porcentagem) / 100. <br>
+            <em>Exemplo: (200 x 15) / 100 = 30. Portanto, 15% de 200 é 30.</em></p>
+            
+            <h3>2. Aplicar Desconto (Subtração)</h3>
+            <p>Muito usado em compras. Se um produto custa R$ 100,00 e tem 20% de desconto.<br>
+            <strong>Cálculo:</strong> Valor - (Valor x Porcentagem / 100).<br>
+            <em>Exemplo: 100 - (100 x 0.20) = 80. O preço final é R$ 80,00.</em></p>
+            
+            <h3>3. Aplicar Acréscimo (Soma)</h3>
+            <p>Usado em juros ou reajustes salariais. Se um aluguel de R$ 1.000,00 sobe 10%.<br>
+            <strong>Cálculo:</strong> Valor + (Valor x Porcentagem / 100).<br>
+            <em>Exemplo: 1000 + (1000 x 0.10) = 1100. O novo valor é R$ 1.100,00.</em></p>
+
+            <h3>Exemplos do Dia a Dia</h3>
+            <ul>
+                <li><strong>Gorjetas:</strong> Calcular 10% de uma conta de restaurante.</li>
+                <li><strong>Promoções:</strong> Saber o valor real de um produto com "30% OFF".</li>
+                <li><strong>Investimentos:</strong> Calcular o rendimento de 1% ao mês sobre um capital.</li>
+                <li><strong>Saúde:</strong> Entender a porcentagem de gordura corporal ou perda de peso.</li>
+            </ul>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">O que é 1% de um valor?</div>
+                <div class="faq-answer">Para achar 1% de qualquer número, basta dividi-lo por 100 ou mover a vírgula duas casas para a esquerda.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Como calcular porcentagem no celular rapidamente?</div>
+                <div class="faq-answer">A maneira mais rápida é usar nossa Calculadora de Porcentagem Online. Basta digitar o valor e a porcentagem e clicar na operação desejada.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Qual a diferença entre porcentagem e fração?</div>
+                <div class="faq-answer">A porcentagem é apenas uma fração onde o denominador é sempre 100. Por exemplo, 50% é a mesma coisa que 50/100 ou 1/2.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Explore outras ferramentas úteis:</h3>
+            <p>Continue otimizando sua vida e finanças com nossas outras calculadoras gratuitas:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../imc/">Calculadora de IMC (Saúde)</a></li>
+                <li><a href="../juros-compostos/">Simulador de Juros Compostos (Investimentos)</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calcPercent(type) {
+            const val = parseFloat(document.getElementById('value').value);
+            const perc = parseFloat(document.getElementById('percent').value);
+            const valueSpan = document.getElementById('perc-value');
+            const textSpan = document.getElementById('perc-text');
+
+            if (isNaN(val) || isNaN(perc)) {
+                alert('Por favor, preencha os dois campos corretamente.');
+                return;
+            }
+
+            let result = 0;
+            let label = '';
+
+            switch(type) {
+                case 'value':
+                    result = (val * perc) / 100;
+                    label = `${perc}% de ${val} é:`;
+                    break;
+                case 'discount':
+                    result = val - ((val * perc) / 100);
+                    label = `${val} com ${perc}% de desconto:`;
+                    break;
+                case 'increase':
+                    result = val + ((val * perc) / 100);
+                    label = `${val} com ${perc}% de acréscimo:`;
+                    break;
+                case 'share':
+                    // Aqui assume-se que o 'val' é a parte e o 'perc' (campo porcentagem) é o total
+                    result = (val / perc) * 100;
+                    label = `${val} representa quanto de ${perc}?:`;
+                    break;
+            }
+
+            valueSpan.innerText = result.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            textSpan.innerText = label;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Calorias Diárias Online - Planeje seu Emagrecimento | Calculadora Fácil</title>
+    <meta name="description" content="Descubra quantas calorias você deve consumir por dia para emagrecer, manter o peso ou ganhar massa. Use nossa calculadora baseada na fórmula Harris-Benedict.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Calorias Diárias</h1>
+        
+        <p class="seo-description">
+            Quer emagrecer com saúde ou ganhar massa muscular? O primeiro passo é conhecer sua TMB (Taxa Metabólica Basal) e seu gasto calórico total. Nossa calculadora fornece a meta exata de calorias para o seu objetivo.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="gender">Gênero:</label>
+                <select id="gender" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem;">
+                    <option value="male">Masculino</option>
+                    <option value="female">Feminino</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="weight">Peso (kg):</label>
+                <input type="number" id="weight" placeholder="Ex: 80" min="1" step="0.1">
+            </div>
+            
+            <div class="form-group">
+                <label for="height">Altura (cm):</label>
+                <input type="number" id="height" placeholder="Ex: 175" min="1" step="0.1">
+            </div>
+            
+            <div class="form-group">
+                <label for="age">Idade:</label>
+                <input type="number" id="age" placeholder="Ex: 30" min="1">
+            </div>
+            
+            <div class="form-group">
+                <label for="activity">Nível de Atividade Física:</label>
+                <select id="activity" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem;">
+                    <option value="1.2">Sedentário (Pouco ou nenhum exercício)</option>
+                    <option value="1.375">Levemente Ativo (Exercício leve 1-3 dias/semana)</option>
+                    <option value="1.55">Moderadamente Ativo (Exercício moderado 3-5 dias/semana)</option>
+                    <option value="1.725">Muito Ativo (Exercício pesado 6-7 dias/semana)</option>
+                    <option value="1.9">Extremamente Ativo (Trabalho físico pesado/Atleta)</option>
+                </select>
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateCalories()">Calcular Necessidade Calórica</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="cal-value">-</div>
+                <div class="result-text" id="cal-text">Sua TMB aparecerá aqui</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Como funcionam as calorias diárias?</h2>
+            <p>Para entender a perda ou ganho de peso, precisamos compreender dois conceitos fundamentais: a <strong>TMB (Taxa Metabólica Basal)</strong> e o <strong>GET (Gasto Energético Total)</strong>.</p>
+            
+            <p>A <strong>TMB</strong> é a quantidade de energia que seu corpo gasta apenas para manter as funções vitais básicas (respiração, batimentos cardíacos, temperatura corporal) enquanto você está em repouso absoluto. Já o <strong>GET</strong> é a TMB somada ao gasto calórico das suas atividades diárias (andar, trabalhar, treinar).</p>
+            
+            <p>Nossa calculadora utiliza a <strong>Equação de Harris-Benedict</strong>, uma das fórmulas mais aceitas mundialmente para estimar o metabolismo basal.</p>
+
+            <h3>Estratégias para cada objetivo</h3>
+            <p>Dependendo do seu objetivo, você deve ajustar a ingestão de calorias em relação ao seu GET:</p>
+            
+            <ul>
+                <li><strong>Para Emagrecer:</strong> Você precisa de um <em>Déficit Calórico</em>. Subtraia entre 300 a 500 calorias do seu GET. Isso força o corpo a usar a gordura estocada como fonte de energia.</li>
+                <li><strong>Para Manter o Peso:</strong> Consuma exatamente a quantidade de calorias do seu GET.</li>
+                <li><strong>Para Ganhar Massa (Hipertrofia):</strong> Você precisa de um <em>Superávit Calórico</em>. Adicione entre 200 a 500 calorias ao seu GET, focando em proteínas para construir tecido muscular.</li>
+            </ul>
+
+            <h3>A Importância dos Macronutrientes</h3>
+            <p>Não se trata apenas de calorias, mas de <em>onde</em> elas vêm. A divisão ideal de macronutrientes varia, mas uma base comum é:</p>
+            <ul>
+                <li><strong>Proteínas (4 kcal/g):</strong> Essenciais para a recuperação muscular e saciedade.</li>
+                <li><strong>Carboidratos (4 kcal/g):</strong> A principal fonte de energia para o cérebro e para treinos intensos.</li>
+                <li><strong>Gorduras (9 kcal/g):</strong> Fundamentais para a regulação hormonal e absorção de vitaminas.</li>
+            </ul>
+
+            <h3>Dicas para controlar as calorias sem sofrer</h3>
+            <p>Contar calorias pode ser cansativo. Aqui estão algumas dicas para simplificar:</p>
+            <ol>
+                <li><strong>Priorize Alimentos Densos em Nutrientes:</strong> Troque calorias vazias (açúcar, farinha branca) por vegetais e proteínas magras.</li>
+                <li><strong>Aumente a Ingestão de Fibras:</strong> Legumes e grãos integrais aumentam a saciedade, facilitando a manutenção do déficit calórico.</li>
+                <li><strong>Beba Água:</strong> Muitas vezes confundimos sede com fome. Beber água antes das refeições ajuda no controle do apetite.</li>
+                <li><strong>Cuidado com Calorias Líquidas:</strong> Sucos adoçados e refrigerantes adicionam centenas de calorias sem trazer saciedade.</li>
+            </ol>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">É possível emagrecer comendo mais de 2000 calorias?</div>
+                <div class="faq-answer">Sim. Se o seu GET for de 2500 calorias, comer 2000 ainda resultará em perda de peso. Tudo depende da sua individualidade biológica e nível de atividade.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">O que acontece se eu comer menos que a minha TMB?</div>
+                <div class="faq-answer">Isso é perigoso. Comer abaixo da TMB por longos períodos pode desacelerar seu metabolismo, causar perda de massa muscular e prejudicar funções hormonais.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Como saber se minha dieta está funcionando?</div>
+                <div class="faq-answer">Acompanhe seu peso semanalmente, mas também use fotos, medidas de cintura e a sensação de energia nos treinos, pois a balança nem sempre reflete a perda de gordura.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Complete seu plano de saúde com:</h3>
+            <p>A nutrição é apenas uma parte. Use nossas outras ferramentas para um acompanhamento completo:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../gordura-corporal/">Calculadora de Gordura Corporal</a></li>
+                <li><a href="../imc-atletas/">IMC para Atletas</a></li>
+                <li><a href="../calculadora-de-agua/">Calculadora de Água Diária</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateCalories() {
+            const gender = document.getElementById('gender').value;
+            const weight = parseFloat(document.getElementById('weight').value);
+            const height = parseFloat(document.getElementById('height').value);
+            const age = parseInt(document.getElementById('age').value);
+            const activity = parseFloat(document.getElementById('activity').value);
+            const valueSpan = document.getElementById('cal-value');
+            const textSpan = document.getElementById('cal-text');
+
+            if (isNaN(weight) || isNaN(height) || isNaN(age) || weight <= 0 || height <= 0 || age <= 0) {
+                alert('Por favor, preencha todos os campos corretamente.');
+                return;
+            }
+
+            let tmb;
+            if (gender === 'male') {
+                // Harris-Benedict for Men: TMB = 66.5 + (13.75 * weight) + (5.003 * height) - (6.75 * age)
+                tmb = 66.5 + (13.75 * weight) + (5.003 * height) - (6.75 * age);
+            } else {
+                // Harris-Benedict for Women: TMB = 655.1 + (9.563 * weight) + (1.85 * height) - (4.676 * age)
+                tmb = 655.1 + (9.563 * weight) + (1.85 * height) - (4.676 * age);
+            }
+
+            const get = tmb * activity;
+
+            valueSpan.innerText = Math.round(get).toLocaleString('pt-BR') + ' kcal';
+            textSpan.innerHTML = `
+                <strong>TMB:</strong> ${Math.round(tmb)} kcal <br>
+                <strong>Gasto Total (GET):</strong> ${Math.round(get)} kcal/dia
+            `;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Dias para Data X Online - Conte os Dias Grátis | Calculadora Fácil</title>
+    <meta name="description" content="Saiba exatamente quantos dias faltam para uma data especial ou quantos dias se passaram. Calcule a diferença entre datas de forma instantânea.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo">Calculadora Fácil</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/">Saúde</a>
+                <a href="/">Financeiro</a>
+                <a href="/">Matemática</a>
+            </nav>
+        </header>
+        
+        <h1>Calculadora de Dias para Data X</h1>
+        
+        <p class="seo-description">
+            Está ansioso por uma viagem, um aniversário ou o fim do ano? Nossa calculadora de diferença de datas conta exatamente quantos dias faltam para o seu evento especial ou quanto tempo se passou desde uma data importante.
+        </p>
+        
+        <!-- ANÚNCIO TOPO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Topo -->
+        </div>
+        
+        <div class="calculator">
+            <div class="form-group">
+                <label for="date1">Data Inicial (ou Hoje):</label>
+                <input type="date" id="date1">
+            </div>
+            
+            <div class="form-group">
+                <label for="date2">Data Final (Data X):</label>
+                <input type="date" id="date2">
+            </div>
+            
+            <button class="btn-calculate" onclick="calculateDays()">Calcular Diferença de Dias</button>
+            
+            <div class="result" id="result">
+                <div class="result-value" id="days-value">-</div>
+                <div class="result-text" id="days-text">Selecione as datas e clique em calcular</div>
+            </div>
+        </div>
+        
+        <!-- ANÚNCIO MEIO -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Meio -->
+        </div>
+        
+        <section class="content-section">
+            <h2>Para que serve a Calculadora de Dias?</h2>
+            <p>Contar dias pode parecer algo simples, mas quando lidamos com datas distantes, anos bissextos e a variação de dias nos meses, fazer a conta de cabeça torna-se complexo. Nossa ferramenta automatiza esse processo para garantir precisão total.</p>
+            
+            <p>Esta ferramenta é amplamente utilizada para:</p>
+            <ul>
+                <li><strong>Planejamento de Eventos:</strong> Saber quanto tempo resta para organizar um casamento, formatura ou festa.</li>
+                <li><strong>Metas e Prazos:</strong> Calcular quantos dias faltam para o prazo final de um projeto, entrega de TCC ou pagamento de impostos.</li>
+                <li><strong>Contagem Regressiva:</strong> Gerar ansiedade positiva para viagens, férias ou o lançamento de um produto.</li>
+                <li><strong>Histórico Pessoal:</strong> Descobrir há quantos dias você parou de fumar, começou a treinar ou iniciou um relacionamento.</li>
+            </ul>
+
+            <h3>Como a matemática de datas funciona?</h3>
+            <p>Computacionalmente, a data é tratada como um número imenso de milissegundos desde uma data base (geralmente 1º de janeiro de 1970). Para calcular a diferença, a ferramenta:</p>
+            <ol>
+                <li>Converte a Data Inicial e a Data Final em milissegundos.</li>
+                <li>Subtrai o menor valor do maior.</li>
+                <li>Divide o resultado por 86.400.000 (que é a quantidade de milissegundos em um dia: 24h * 60m * 60s * 1000ms).</li>
+            </ol>
+
+            <h3>Exemplos de Uso Comuns</h3>
+            <p><strong>Cenário A (Contagem Regressiva):</strong> Hoje é 1º de Abril e você quer saber quantos dias faltam para o Natal (25 de Dezembro). A calculadora informará exatamente a quantidade de dias, considerando se o ano é bissexto ou não.</p>
+            <p><strong>Cenário B (Tempo Decorrido):</strong> Você começou um curso em 15 de Janeiro e quer saber há quantos dias está estudando. Ao colocar a data de início e a de hoje, você terá o número exato de dias de dedicação.</p>
+        </section>
+        
+        <section class="content-section">
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            <div class="faq-item">
+                <div class="faq-question">A calculadora considera anos bissextos?</div>
+                <div class="faq-answer">Sim. A lógica de datas do JavaScript, utilizada em nossa ferramenta, considera automaticamente o dia 29 de fevereiro em anos bissextos, garantindo a precisão do cálculo.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Posso calcular a diferença entre datas de anos diferentes?</div>
+                <div class="faq-answer">Com certeza. Você pode calcular a diferença entre qualquer duas datas, seja de dias, meses ou décadas de distância.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">É possível calcular a diferença em horas?</div>
+                <div class="faq-answer">Esta calculadora específica foca em dias inteiros. Para cálculos de horas e minutos, seriam necessários campos de horário, mas para a maioria dos planejamentos, a contagem de dias é a mais útil.</div>
+            </div>
+        </section>
+
+        <section class="content-section" style="background: #eef7ff; border: 1px solid #3498db;">
+            <h3>Outras ferramentas de utilidade:</h3>
+            <p>Facilite sua organização com nossas outras calculadoras gratuitas:</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><a href="../calculadora-de-idade/">Calculadora de Idade Exata</a></li>
+                <li><a href="../regra-de-3/">Calculadora de Regra de 3</a></li>
+                <li><a href="../porcentagem/">Calculadora de Porcentagem</a></li>
+            </ul>
+        </section>
+        
+        <!-- ANÚNCIO FINAL -->
+        <div class="ad-placeholder">
+            <!-- Espaço para Anúncio AdSense Final -->
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Calculadora Fácil. Todos os direitos reservados.</p>
+            <p>
+                <a href="../politica-privacidade.html">Política de Privacidade</a> | 
+                <a href="../termos-de-uso.html">Termos de Uso</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateDays() {
+            const d1 = new Date(document.getElementById('date1').value);
+            const d2 = new Date(document.getElementById('date2').value);
+            const valueSpan = document.getElementById('days-value');
+            const textSpan = document.getElementById('days-text');
+
+            if (isNaN(d1) || isNaN(d2)) {
+                alert('Por favor, selecione as duas datas.');
+                return;
+            }
+
+            const diffTime = Math.abs(d2 - d1);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+            valueSpan.innerText = diffDays.toLocaleString('pt-BR') + ' Dias';
+            
+            if (d2 > d1) {
+                textSpan.innerText = `Faltam ${diffDays.toLocaleString('pt-BR')} dias para a data final.`;
+            } else if (d2 < d1) {
+                textSpan.innerText = `Já se passaram ${diffDays.toLocaleString('pt-BR')} dias desde a data final.`;
+            } else {
+                textSpan.innerText = `As datas são a mesma!`;
+            }
+        }
+    </script>
+</body>
+</html>
